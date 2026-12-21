@@ -26,6 +26,7 @@ A arquitetura do projeto será desenvolvida pensando na expansão futura para ou
 - Wii
 - N3DS
 - Wii U
+- Lightweight PC programs
 
 ## Objetivo
 
