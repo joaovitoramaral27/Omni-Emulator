@@ -1,6 +1,6 @@
 # Omni-Emulator
 
-O Omni é um projeto de Multi Emulação mobile desenvolvido em C++, SDK e Kotlin, criado com foco em dispositivos móveis.
+O Omni é um projeto de Multi Emulação mobile desenvolvido em C++, criado com foco em dispositivos móveis.
 
 O projeto tem como objetivo inicialmente oferecer suporte aos consoles portáteis como:
 
